@@ -3,9 +3,16 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
     <title>Matías | Front End Developer</title>
 
     <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+
+
 </head>
 
 <body>
@@ -17,7 +24,8 @@
                 <li><a href="#about">Sobre mí</a></li>
                 <li><a href="#skills">skills</a></li>
                 <li><a href="#projects">Proyectos</a></li>
-                <li><a href="#contact">contacto</a></li>
+                <li><a href="#contact">contacto</a></li>                
+
              </ul>
         </nav>
     </header>
@@ -26,46 +34,95 @@
 
         <img src="img/foto-perfil.jpg" alt="foto perfil">
 
-        <h1>Hola, soy Matías</h1>
+        <p class="saludo">Hola, soy</p>
+        
+        <h1>Matías Gallegos</h1>
 
-        <h3>Desarrollador Front End</h3>
+        <h2>Desarrollador Front End</h2>
 
-        <p>
+        <p class="descripcion">
            
             Creando sitios modernos, responsivos y enfocados en la experiencia del usuario
         </p>
 
         <div class="buttons">
-            <a href="#projects">Ver Proyectos</a>
-            <a href="#contact">Contactarme</a>
+            <a href="#projects" class="btn-primary js-btn-open-projects">Ver Proyectos</a>
+            <a href="#contact" class="btn-secondary">Contactarme</a>
         </div>
 
    </section> 
 
-   <section id="about">
-    <h2>Sobre mí</h2>
+   <section id="about" class="about">
+    
+    <div class="about-content">
 
-    <p>
-        Soy desarrollador Front End en formación. Actualmente estudio HTML, CSS,
-        JavaScript y WordPress mientras construyo proyectos reales para seguir creciendo profesionalmente.
-    </p>
+        <div class="about-text">
+            
+            <h2>Sobre mí</h2>
 
+            <p>
+                Soy <strong>Matías Gallegos</strong>, desarrollador Front End en formación, apasionado por crear interfaces modernas, intuitivas y responsivas.
+            </p>
+
+            <p>
+                Actualmente estoy profundizando mis conocimientos en HTML, CSS, JavaScript, Git, GitHub y WordPress, desarrollando proyectos reales para seguir creciendo profesionalmente.
+            </p>
+
+            <p>
+                Después de más de diez años trabajando en el área comercial de grandes empresas, decidí enfocar mi carrera en el desarrollo web. Esa experiencia me permitió fortalecer habilidades como la responsabilidad, la organización, el trabajo por objetivos y la comunicación, que hoy complemento con mi formación técnica.
+            </p>
+
+        </div>
+
+        <div class="info-card">
+            <strong>Ubicación</strong><br>
+            Paraná, Entre Ríos
+        </div>
+
+        <div class="info-card">
+            <strong>Especialidad</strong><br>
+            Front End
+        </div>
+
+        <div class="info-card">
+            <strong>Tecnologías</strong><br>
+            HTML . CSS . JavaScript
+        </div>
+
+        <div class="info-card">
+            <strong>Objetivo</strong><br>
+            Conseguir mi primera experiencia como Front End Developer
+        </div>
+
+    </div>
+
+
+    </div>
+
+    
     </section>
 
-    <section id="skills">
-        <h2>Skills</h2>
+    <section id="skills" class="skills">
+        <h2>Tecnologías</h2>
+        <p class="section-description">
+            Herramientas y tecnologías que estoy utilizando en mis proyectos.
+        </p>
 
-        <div class="skills-container">
+        <div class="skills-grid">
 
-            <div class="card">HTML</div>
-            <div class="card">CSS</div>
-            <div class="card">JavaScript</div>
-            <div class="card">WordPress</div>
-            <div class="card">Git</div>
-            <div class="card">GitHub</div>
-            
+            <div class="skill-card">HTML</div>
+            <div class="skill-card">CSS</div>
+            <div class="skill-card">JavaScript</div>
+            <div class="skill-card">WordPress</div>
+            <div class="skill-card">Git</div>
+            <div class="skill-card">GitHub</div>
+            <div class="skill-card">Responsive Design</div>
+            <div class="skill-card">Flexbox</div>
+            <div class="skill-card">CsS Grid</div>
+           
         </div>         
     </section>
+
 
     <section id="projects">
 
